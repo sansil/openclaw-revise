@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "revise-ai",
+  "version": "1.0.0",
+  "description": "Proofread and polish writing with your Revise AI rules, and see exactly what changed. Sign in with your Revise account; no API keys.",
+  "author": { "name": "Revise AI", "email": "contact@revise.net", "url": "https://www.revise.net" },
+  "homepage": "https://www.revise.net/mcp",
+  "repository": "https://github.com/sansil/openclaw-revise",
+  "license": "MIT",
+  "keywords": ["writing", "proofreading", "editing", "grammar", "mcp"]
+}
