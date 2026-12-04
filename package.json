@@ -1,0 +1,54 @@
+{
+  "name": "@sansil/openclaw-revise",
+  "version": "1.0.0",
+  "description": "Revise AI for OpenClaw: proofread and polish writing with your own rules over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kalagmitan",
+  "homepage": "https://www.revise.net/mcp",
+  "bugs": {
+    "url": "https://github.com/sansil/openclaw-revise/issues",
+    "email": "contact@revise.net"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sansil/openclaw-revise"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "mcp",
+    "revise",
+    "revise-ai",
+    "writing",
+    "proofreading"
+  ],
+  "files": [
+    "dist",
+    "skills",
+    "assets",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.ts dist/index.js"
+  },
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.11.1"
+    },
+    "build": {
+      "openclawVersion": "2026.12.2"
+    }
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.11.1"
+  }
+}

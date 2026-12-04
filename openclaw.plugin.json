@@ -1,0 +1,30 @@
+{
+  "id": "revise",
+  "name": "Revise AI",
+  "version": "1.0.0",
+  "description": "Proofread and polish writing with the user's own Revise AI rules and show exactly what changed.",
+  "categories": ["documents-files"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "mcpServers": {
+    "revise": {
+      "url": "https://www.app.revise.net/api/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "oauth": {
+        "scope": "openid profile email offline_access"
+      }
+    }
+  },
+  "skills": [
+    "./skills"
+  ],
+  "recommendedPrompts": [
+    "Proofread this passage with Revise and tell me what changed.",
+    "List my Revise rules and apply the one that fits this text.",
+    "Save this draft to Revise and give me the link."
+  ]
+}
